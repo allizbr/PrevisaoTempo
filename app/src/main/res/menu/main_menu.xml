@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_more"
+        android:title="Mais"
+        android:icon="@drawable/ic_three_dots_vertical"
+        app:showAsAction="always">
+
+        <menu>
+            <item
+                android:id="@+id/menu_sobre"
+                android:title="Sobre"
+                android:icon="@android:drawable/ic_menu_info_details" />
+        </menu>
+    </item>
+
+</menu>
